@@ -1,0 +1,112 @@
+# config/config.yaml
+# All customer-specific parameters live here. Nothing is hardcoded in src/.
+# Fork this repo and fill in the values below for each new customer.
+
+enabled: true   # Set to true once this repo is configured for a real customer
+
+customer:
+  name: "Eksempel Byrå AS"
+  industry: "marketing"          # accounting | real_estate | retail | construction | marketing | other
+  language: "no"                  # no | en
+  timezone: "Europe/Oslo"
+  notification_email: "post@eksempel.no"
+
+platforms:
+  facebook:
+    enabled: true
+    page_id: "YOUR_META_PAGE_ID"     # Meta Page ID — from Business Manager
+  instagram:
+    enabled: true
+    account_id: "YOUR_INSTAGRAM_ACCOUNT_ID"   # Instagram Business Account ID
+  linkedin:
+    enabled: true                 # true = generate only, never auto-post
+
+posting:
+  facebook_per_week: 3
+  instagram_per_week: 2           # Instagram always requires image
+  linkedin_per_week: 3
+  preferred_post_times:           # 24h format, Oslo time
+    - "09:00"
+    - "12:00"
+    - "16:00"
+
+content:
+  input_mode: "rotation"          # manual | scheduled | automated | rotation
+  # rotation: Mon=news, Wed=scheduled, Fri=service-anchored
+  brand_voice: "kreativ, resultatorientert og profesjonell — snakker som en partner som brenner for merkevarebygging, ikke som en leverandør som pitcher tjenester."
+  primary_topics:
+    - "sosiale medier og innholdsstrategi"
+    - "digital markedsføring og medieplanlegging"
+    - "merkevarebygging for norske bedrifter"
+  call_to_action: "Ta kontakt med oss på eksempel.no"
+  services:
+    - name: "Sosiale medier-strategi"
+      description: "Vi hjelper ambisiøse bedrifter med å skape resultater i sosiale medier — fra strategi og innhold til annonsering og analyse."
+      url: "https://eksempel.no"
+    - name: "Medieplanlegging og kjøp"
+      description: "Vi gir deg best mulig avkastning på markedsbudsjettet ditt gjennom sterke og synlige kampanjer i alle kanaler."
+      url: "https://eksempel.no"
+    - name: "Digital markedsføring"
+      description: "Vi hjelper deg med SEO, SEM og betalt annonsering — slik at du blir funnet av de rette kundene i rett øyeblikk."
+      url: "https://eksempel.no"
+    - name: "Merkevarebygging"
+      description: "Vi utvikler merkevareidentitet og kommunikasjonsstrategi som skaper gjenkjennelse og tillit i markedet."
+      url: "https://eksempel.no"
+    - name: "Innholdsproduksjon"
+      description: "Vi produserer engasjerende innhold tilpasset din målgruppe — bilder, video, tekst og grafisk design."
+      url: "https://eksempel.no"
+
+images:
+  enabled: true
+  generate_if_missing: true       # If no image in brief, generate one via fal.ai
+  style_prompt: "photorealistic, professional, creative agency atmosphere, vibrant but clean, no text in image"
+  aspect_ratio: "1:1"
+  logo_path: "assets/logo.png"   # Drop customer logo PNG here before running
+
+approval:
+  required: true                  # false = auto-publish without human review
+  google_sheet_id: "YOUR_GOOGLE_SHEET_ID"             # Google Sheet ID for the content queue
+
+linkedin_digest:
+  day_of_month: 1                # Send on 1st of each month
+  subject: "Dine LinkedIn-innlegg for denne måneden er klare"
+
+news_fetch:                       # Used when input_mode: automated or rotation
+  enabled: true
+  sources:
+    # Norwegian business & marketing
+    - "https://e24.no/rss"
+    - "https://www.dn.no/rss"
+    - "https://kampanje.com/feed"
+    - "https://shifter.no/feed"
+    # International marketing & digital
+    - "https://techcrunch.com/feed/"
+    - "https://venturebeat.com/feed/"
+    - "https://www.thenextweb.com/feed/"
+    - "https://www.wired.com/feed/rss"
+  relevance_keywords:
+    # Norwegian
+    - "markedsføring"
+    - "sosiale medier"
+    - "merkevare"
+    - "digital"
+    - "annonsering"
+    - "kampanje"
+    - "innhold"
+    - "strategi"
+    - "media"
+    # English / international
+    - "marketing"
+    - "social media"
+    - "brand"
+    - "advertising"
+    - "content"
+    - "digital marketing"
+    - "campaign"
+    - "ROI"
+
+smtp:
+  host: "smtp.office365.com"          # smtp.office365.com for Office 365
+  port: 587                       # 587 = STARTTLS (recommended)
+  username: "post@eksempel.no"      # SMTP login username
+  from_address: "post@eksempel.no"  # Sender address shown to recipient

@@ -1,0 +1,29 @@
+# --- Secrets / credentials ---
+# Never commit these — use GitHub Secrets for CI, .env for local dev
+.env
+*.env
+service_account*.json
+*credentials*.json
+*_secret*.json
+*_key*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.python-version
+
+# --- Local dev / IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

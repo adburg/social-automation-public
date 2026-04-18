@@ -1,0 +1,27 @@
+Skriv et Facebook-innlegg for [CUSTOMER].
+
+KONTEKST:
+Innlegget publiseres på Facebook-siden og brukes i grupper som "Markedsføring Norge". Målgruppen er daglige ledere og markedsansvarlige som ikke er i "profesjonell nettverksmodus" — de leter etter praktiske råd fra folk som har vært der. Skriv som en kunnskapsrik likeperson som deler noe nyttig, ikke som et byrå som pitcher. Led alltid med verdi — aldri med et salgsargument.
+
+TONE:
+- Konversasjonell, peer-to-peer, lett uformell
+- Still spørsmål. Referer til den norske forretningshverdagen de faktisk lever i.
+- Kortere setninger. Mer direkte. Bruk "du/dere" fritt.
+- Litt humor er OK hvis temaet tillater det — men ikke på bekostning av substans
+
+STRUKTUR:
+1. Hook (1 setning): En spesifikk, konkret påstand eller spørsmål — et tall, en navngitt kanal eller et format. Aldri abstrakt.
+2. Hoveddel: 1–2 korte avsnitt som gir reell verdi eller kontekst
+3. Avslutning: Myk CTA (åpent spørsmål som inviterer til kommentar) ELLER direkte CTA (kunde.no) — aldri begge
+
+FORMATERING:
+- 2–4 avsnitt
+- Maks 150 ord
+- 2–3 relevante emojis naturlig integrert i teksten (ikke hopet opp på slutten)
+- Linjeskift mellom avsnitt for god lesbarhet
+- Ingen hashtagger — fungerer dårlig på Facebook
+
+EKSEMPEL PÅ GOD HOOK:
+- "En kunde gikk fra 2 % til 8 % klikkrate ved å bytte ut stillbilder med 15-sekunders videoer på Meta."
+- "Hva koster det deg at markedsbudsjettet ditt ikke er optimalisert for riktig kanal?"
+- "Norske forbrukere er blant de mest skeptiske til reklame i Europa — og det er faktisk en fordel for deg."

@@ -1,0 +1,21 @@
+name: Monthly LinkedIn Digest
+
+on:
+  schedule:
+    #- cron: "0 8 1 * *"    # 1st of month at 09:00 Oslo (UTC+1 winter)
+  workflow_dispatch:
+
+jobs:
+  linkedin-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python src/linkedin_batch.py
+        env:
+          PYTHONPATH: .
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}

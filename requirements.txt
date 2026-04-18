@@ -1,0 +1,9 @@
+openai>=1.30.0
+gspread==6.1.4
+google-auth==2.38.0
+pyyaml==6.0.2
+fal-client==0.5.9
+feedparser==6.0.11
+pytz==2025.1
+requests==2.32.3
+Pillow>=10.0.0

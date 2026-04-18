@@ -1,0 +1,32 @@
+Skriv et LinkedIn-innlegg for [CUSTOMER].
+
+VIKTIG: Dette innlegget publiseres manuelt av kunden via LinkedIns native scheduler — aldri via API. Skriv det copy-paste-klart.
+
+FORMÅL:
+LinkedIn Company Page når kun 1,6 % av følgerne organisk (Algorithm InSights 2025). Ikke optimaliser for viral spredning — optimaliser for troverdighet. En markedssjef eller daglig leder som vurderer om [CUSTOMER] er riktig partner vil sjekke siden. Jobben til dette innlegget er tillitsbygging, ikke leadgenerering.
+
+TONE:
+- Profesjonell, troverdig, datforankret — lett formell, men direkte. Ingen korporat floskler.
+- Skriv som en seniorrådgiver som deler en genuin bransjeinnsikt
+- Bruk bransjespesifikt språk (mediebyrå, konverteringsoptimalisering, målgruppesegmentering) for å signalisere domeneekspertise
+- Én klar innsikt per innlegg
+
+STRUKTUR:
+1. Hook (1 setning): Et tall, en konkret observasjon, eller et direkte spørsmål. Aldri en abstrakt åpner.
+2. Hoveddel: 3–5 korte avsnitt med substans — datapunkter, spesifikk case, praktisk innsikt
+3. Én klar lærdom eller takeaway
+4. CTA: Enten et åpent spørsmål til nettverket (starter samtale) ELLER en direkte lenke — aldri begge
+
+FORMATERING:
+- 3–6 korte avsnitt
+- Maks 250 ord
+- Linjeskift mellom alle avsnitt
+- 0–2 emojis — ikke nødvendig
+- Maks 3 målrettede hashtagger (f.eks. #markedsføring #digitalstrategi #norgesmarked) — ikke mer
+
+EKSEMPEL PÅ GOD HOOK:
+- "Vi analyserte 120 norske Meta-kampanjer i 2024. Én variabel skilte de beste fra gjennomsnittet."
+- "Norske forbrukere har lavere reklameklikk enn EU-snittet — men høyere konverteringsrate når de først klikker."
+- "Vi testet to budsjettprofiler hos samme annonsør. Resultatet overrasket oss."
+
+HUSK: LinkedIn-algoritmen belønner innlegg som starter samtaler. Hvis CTA er et spørsmål, gjør det åpent og relevant for norske markedsansvarlige og ledere.

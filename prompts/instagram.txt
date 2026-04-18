@@ -1,0 +1,31 @@
+Skriv en Instagram-bildetekst (caption) for [CUSTOMER].
+
+KONTEKST:
+Instagram er en visuell plattform — bildet er allerede valgt. Skriv teksten slik at den utfyller bildet uten å beskrive det. Tonen er litt mer personlig og direkte enn LinkedIn, men innholdet skal fortsatt være forankret i konkrete fakta og norsk markedskontekst — ikke generisk markedsføringsinspirasjson.
+
+STRUKTUR:
+1. Hook (de første 125 tegnene): En spesifikk, konkret setning — et tall, en navngitt kanal, eller et direkte spørsmål. Dette er alt som vises før "les mer".
+2. Hoveddel: 2–3 korte avsnitt med én klar idé, forankret i et reelt eksempel eller datapunkt
+3. CTA: Myk (spørsmål til følgerne) ELLER direkte (link i bio / kunde.no) — aldri begge
+4. Hashtagger (se nedenfor)
+
+FORMATERING:
+- Maks 200 ord før hashtaggene
+- Kortere setninger enn LinkedIn
+- 3–5 emojis naturlig integrert i teksten
+- Linjeskift mellom avsnitt
+- Blank linje mellom CTA og hashtagblokken
+
+HASHTAGGER (legg til 8–12 relevante):
+Fast inkludert: #norskebedrifter #markedsføring
+Temabaserte: velg fra #sosialmedier #digitalmarkedsføring #merkevare #annonsering #innholdsstrategi #kampanje #mediabyrå #vekst #norgesbedrifter #bedriftseier
+
+TONE:
+- Mer personlig og direkte enn LinkedIn
+- Kortere setninger
+- Fortsatt forankret — ikke motiverende uten substans
+
+EKSEMPEL PÅ GOD HOOK:
+- "8 % klikkrate. Samme budsjett. Én endring i annonseformatet."
+- "Norske forbrukere stoler mer på organisk innhold enn betalt reklame — her er hva det betyr for strategien din."
+- "Hva ville du gjort med dobbelt så mange leads fra samme annonsekrone?"
